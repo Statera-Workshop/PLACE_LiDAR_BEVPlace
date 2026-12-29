@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pc_bevplace_model.pth",
+      "run": "pc_bevplace",
+      "sha256": "abebfe7e09ccceb2c5e0dff97864a3a46e7d8440fb205229c7c5deed01bda788",
+      "mb": 2.2
+    }
+  ]
+}
