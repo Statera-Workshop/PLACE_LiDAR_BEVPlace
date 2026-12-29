@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| BEVPlace | `representation.feature_embedding` | supervised (place identity) | from_scratch, S budget | fail(below_min) | 0.917 | 0 / 1 |
+| BEVPlace | `representation.feature_embedding` | supervised (place identity) | from_scratch, S budget | fail(below_min) | 0.917 | 1 / 5 |
 
 ## Method
 
@@ -29,6 +29,12 @@ Value: recall@1.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `pc_bevplace` | 0.917 | 0.870 | 0.920 | 0.492 -> 0.032 | fail(below_min) |
+| 778 | `pc_bevplace_s778` | 0.907 | 0.870 | 0.920 | 0.452 -> 0.030 | fail(below_min) |
+| 779 | `pc_bevplace_s779` | 0.918 | 0.870 | 0.920 | 0.515 -> 0.036 | fail(below_min) |
+| 780 | `pc_bevplace_s780` | 0.917 | 0.870 | 0.920 | 0.556 -> 0.038 | fail(below_min) |
+| 781 | `pc_bevplace_s781` | 0.925 | 0.870 | 0.920 | 0.431 -> 0.032 | pass |
+
+All 5 finished seeds: mean 0.917, range 0.907 - 0.925 (failed runs included).
 
 ![training loss](curve.png)
 
@@ -52,6 +58,9 @@ There is no second drive through the same place in these data, so this is not a 
 **This method did not pass the S rule here (seed 777).** The failed runs are published as they are:
 
 - seed 777 (`pc_bevplace`): fail(below_min) - 0.9166666865348816 < 0.92
+- seed 778 (`pc_bevplace_s778`): fail(below_min) - 0.9066666960716248 < 0.92
+- seed 779 (`pc_bevplace_s779`): fail(below_min) - 0.9183333516120911 < 0.92
+- seed 780 (`pc_bevplace_s780`): fail(below_min) - 0.9166666865348816 < 0.92
 
 If you can make it pass on the same data and budget, please open an Issue or a Pull Request with your change and the resulting `results/<run>/` files.
 

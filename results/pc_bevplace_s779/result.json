@@ -1,0 +1,32 @@
+{
+  "model": "pc_bevplace_s779",
+  "group": "PLACE",
+  "stage": "S-train",
+  "metric": "recall_at_1",
+  "value": 0.9183333516120911,
+  "baseline": 0.8700000047683716,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.92
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 02:16:39",
+  "extra": {
+    "database": 600,
+    "data": "KITTI Object, synthetic revisit",
+    "seed": 779,
+    "params": 552920,
+    "light_reimplementation": true,
+    "recall5": 0.9916666746139526,
+    "simple_reference_recall1": 0.8700000047683716,
+    "train_min": 5.9,
+    "peak_vram_gb": 1.28,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.5151510831713676,
+  "last10_loss": 0.03554813270829618,
+  "steps": 5000,
+  "gpu_h": 0.098,
+  "end": "2026-12-30 02:22:31"
+}
