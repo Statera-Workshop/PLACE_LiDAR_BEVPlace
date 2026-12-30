@@ -51,7 +51,7 @@ All 5 finished seeds: mean 0.917, range 0.907 - 0.925 (failed runs included).
 
 </details>
 
-There is no second drive through the same place in these data, so this is not a localisation benchmark. Consecutive frames of one drive can be near duplicates in the database; a recall below 1 does not always mean a wrong place.
+There is no second drive through the same place in these data, so this is not a localisation benchmark. Consecutive frames of one drive can be near duplicates in the database; a recall below 1 does not always mean a wrong place. **Limit of this test:** the query comes from the same scan, so the height histogram used as the reference hardly changes, and it gets stronger with more points (8,192 here, 1,024-2,048 for some other models of this series). The minimum is therefore high (0.92-0.93), and a failure here does not show that the method is weaker than models with a lower minimum. The minimum was fixed before the runs and was not changed.
 
 ## Known failures - challengers welcome
 
